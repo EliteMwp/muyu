@@ -1,0 +1,8 @@
+.DS_Store
+DerivedData/
+build/
+
+# Local scratch projects that are not part of 木鱼.
+.niu-ma-upload/
+NiuMaApp/
+NiuMaApp.xcodeproj/
